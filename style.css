@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+:root {
+    --background-color-light: #FEFEFE;
+    --background-color-dark: #1c1c1c;
+    --text-color-light: #222222;
+    --text-color-dark: #FEFEFE;
+    color-scheme: light dark;
+}
+
+* {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+html {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 13px;
+    color: light-dark(var(--text-color-light), var(--text-color-dark));
+    line-height: 1.5;
+}
+
+body {
+    background-color: light-dark(var(--background-color-light), var(--background-color-dark));
+    /* color: var(--text-color); */
+}
+
+.content {
+    max-width: 100ch;
+    margin: 1rem auto;
+    padding: 1rem; 
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+p, a, h2, li {
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+ul {
+    list-style-type: square;
+}
+
+ul > ul {
+    list-style-type: circle;
+}
+
+h2 {
+    text-transform: uppercase;
+    font-size: 1.25rem;
+}
+
+strong {
+    text-decoration: underline;
+}
+
+img {
+    width: 100%;
+    border: 1px solid light-dark(var(--text-color-light), var(--text-color-dark));
+}
+
+button {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid light-dark(var(--text-color-light), var(--text-color-dark));
+    background-color: transparent;
+    color: var(--text-color);
+    cursor: pointer;
+    box-shadow: 2px 2px 0px light-dark(var(--text-color-light), var(--text-color-dark));
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid light-dark(var(--text-color-light), var(--text-color-dark));
+}
+
+td, th {
+    padding: 0.5rem;
+    border: 1px solid light-dark(var(--text-color-light), var(--text-color-dark));
+}
+
+/* Make the button look pressed by animating so that it moves to the shadow */
+button:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+.light {
+    color-scheme: light;
+}
+
+.dark {
+    color-scheme: dark;
+}
+
+@media screen and (max-width: 600px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+/* @media screen and (max-width: 450px) {
+    html {
+        font-size: 11px;
+    }
+} */
