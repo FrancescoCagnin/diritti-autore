@@ -2,7 +2,7 @@
 
 :root {
     --background-color-light: #FEFEFE;
-    --background-color-dark: #1c1c1c;
+    --background-color-dark: #1C1C1C;
     --text-color-light: #222222;
     --text-color-dark: #FEFEFE;
     color-scheme: light dark;
@@ -23,7 +23,7 @@ nav {
 }
 
 html {
-    font-family: "JetBrains Mono", "Helvetica";
+    font-family: "JetBrains Mono", sans-serif;
     font-size: 16px;
     color: light-dark(var(--text-color-light), var(--text-color-dark));
     line-height: 1.5;
@@ -93,7 +93,7 @@ h3 {
 }
 
 strong {
-    font-weight: 800;
+    font-weight: 800; 
 }
 
 img {
